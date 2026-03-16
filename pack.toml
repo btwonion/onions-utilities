@@ -1,13 +1,13 @@
 name = "onions-utilities"
 author = "btwonion"
-version = "3.0.2"
+version = "3.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9a1561d50e25688759d9bac91f1c8c525d903360d014541d4f9ef7dba77d04af"
+hash = "7f099e2056bc460a714ab97443b0c575c31356512fadac2239b58b01d5ece4b3"
 
 [versions]
-fabric = "0.16.12"
-minecraft = "1.21.5"
+fabric = "0.18.4"
+minecraft = "1.21.11"

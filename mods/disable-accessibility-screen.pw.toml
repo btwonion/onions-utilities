@@ -1,0 +1,13 @@
+name = "Disable Accessibility Screen"
+filename = "disableaccessibilityscreen-1.2.1+1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DohVVqgL/versions/eoxTZBGv/disableaccessibilityscreen-1.2.1%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "06b28537a79d1a96d340800d4c6709afa56266db4cc1fc758f137ee99ff7536b239ec1b7ff4688b5f9233185c3b56591a4dbc20724ee1c1b6bff111bad128338"
+
+[update]
+[update.modrinth]
+mod-id = "DohVVqgL"
+version = "eoxTZBGv"
